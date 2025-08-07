@@ -1,0 +1,1061 @@
+Dependencies for Project 'P02_Location_ Lora_Gateway_HAL', Target 'P02_Location_ Lora_Gateway_HAL': (DO NOT MODIFY !)
+CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\ARMCC
+F (startup_stm32f103xe.s)(0x68935AA3)(--cpu Cortex-M3 -g --apcs=interwork --pd "__MICROLIB SETA 1"-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include--pd "__UVISION_VERSION SETA 542" --pd "STM32F10X_HD SETA 1" --pd "_RTE_ SETA 1"--list startup_stm32f103xe.lst --xref -o "p02_location_ lora_gateway_hal\startup_stm32f103xe.o" --depend "p02_location_ lora_gateway_hal\startup_stm32f103xe.d")
+F (../Core/Src/main.c)(0x6893598D)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\main.o" --omf_browse "p02_location_ lora_gateway_hal\main.crf" --depend "p02_location_ lora_gateway_hal\main.d")
+I (../Core/Inc/main.h)(0x6892F495)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+I (../Core/Inc/spi.h)(0x6892F494)
+I (../Core/Inc/usart.h)(0x6891BA9E)
+I (../Core/Inc/gpio.h)(0x6891B8DE)
+I (..\Development\Com\Com_Debug.h)(0x688D8915)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdio.h)(0x66E15DA1)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\string.h)(0x66E15DA3)
+I (..\Development\Com\Com_Util.h)(0x688F0AEA)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\time.h)(0x66E15DA4)
+I (..\Development\Int\Int_LLCC68.h)(0x6891E0DC)
+I (..\Development\Int\Lora\driver_llcc68.h)(0x689189D4)
+I (..\Development\Int\Lora\driver_llcc68_interface.h)(0x689187E5)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdarg.h)(0x66E15D9F)
+I (..\Development\Int\Int_W5500.h)(0x6893321E)
+I (..\Development\Int\Ethernet\wizchip_conf.h)(0x68930CE6)
+I (..\Development\Int\Ethernet\W5500/w5500.h)(0x6836FF84)
+I (..\Development\Int\Ethernet\socket.h)(0x6836FF7F)
+I (..\Development\Com\Com_Config.h)(0x68932C79)
+F (../Core/Src/gpio.c)(0x6892F494)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\gpio.o" --omf_browse "p02_location_ lora_gateway_hal\gpio.crf" --depend "p02_location_ lora_gateway_hal\gpio.d")
+I (../Core/Inc/gpio.h)(0x6891B8DE)
+I (../Core/Inc/main.h)(0x6892F495)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Core/Src/spi.c)(0x6892F494)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\spi.o" --omf_browse "p02_location_ lora_gateway_hal\spi.crf" --depend "p02_location_ lora_gateway_hal\spi.d")
+I (../Core/Inc/spi.h)(0x6892F494)
+I (../Core/Inc/main.h)(0x6892F495)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Core/Src/usart.c)(0x6891BA9E)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\usart.o" --omf_browse "p02_location_ lora_gateway_hal\usart.crf" --depend "p02_location_ lora_gateway_hal\usart.d")
+I (../Core/Inc/usart.h)(0x6891BA9E)
+I (../Core/Inc/main.h)(0x6892F495)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Core/Src/stm32f1xx_it.c)(0x6891B8DF)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\stm32f1xx_it.o" --omf_browse "p02_location_ lora_gateway_hal\stm32f1xx_it.crf" --depend "p02_location_ lora_gateway_hal\stm32f1xx_it.d")
+I (../Core/Inc/main.h)(0x6892F495)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+I (../Core/Inc/stm32f1xx_it.h)(0x6891B8DF)
+F (../Core/Src/stm32f1xx_hal_msp.c)(0x6891B8DF)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\stm32f1xx_hal_msp.o" --omf_browse "p02_location_ lora_gateway_hal\stm32f1xx_hal_msp.crf" --depend "p02_location_ lora_gateway_hal\stm32f1xx_hal_msp.d")
+I (../Core/Inc/main.h)(0x6892F495)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c)(0x669E6878)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\stm32f1xx_hal_gpio_ex.o" --omf_browse "p02_location_ lora_gateway_hal\stm32f1xx_hal_gpio_ex.crf" --depend "p02_location_ lora_gateway_hal\stm32f1xx_hal_gpio_ex.d")
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c)(0x669E6879)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\stm32f1xx_hal_spi.o" --omf_browse "p02_location_ lora_gateway_hal\stm32f1xx_hal_spi.crf" --depend "p02_location_ lora_gateway_hal\stm32f1xx_hal_spi.d")
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c)(0x669E6878)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\stm32f1xx_hal.o" --omf_browse "p02_location_ lora_gateway_hal\stm32f1xx_hal.crf" --depend "p02_location_ lora_gateway_hal\stm32f1xx_hal.d")
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c)(0x669E6879)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\stm32f1xx_hal_rcc.o" --omf_browse "p02_location_ lora_gateway_hal\stm32f1xx_hal_rcc.crf" --depend "p02_location_ lora_gateway_hal\stm32f1xx_hal_rcc.d")
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c)(0x669E6879)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\stm32f1xx_hal_rcc_ex.o" --omf_browse "p02_location_ lora_gateway_hal\stm32f1xx_hal_rcc_ex.crf" --depend "p02_location_ lora_gateway_hal\stm32f1xx_hal_rcc_ex.d")
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c)(0x669E6878)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\stm32f1xx_hal_gpio.o" --omf_browse "p02_location_ lora_gateway_hal\stm32f1xx_hal_gpio.crf" --depend "p02_location_ lora_gateway_hal\stm32f1xx_hal_gpio.d")
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c)(0x669E6878)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\stm32f1xx_hal_dma.o" --omf_browse "p02_location_ lora_gateway_hal\stm32f1xx_hal_dma.crf" --depend "p02_location_ lora_gateway_hal\stm32f1xx_hal_dma.d")
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c)(0x669E6878)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\stm32f1xx_hal_cortex.o" --omf_browse "p02_location_ lora_gateway_hal\stm32f1xx_hal_cortex.crf" --depend "p02_location_ lora_gateway_hal\stm32f1xx_hal_cortex.d")
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c)(0x669E6879)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\stm32f1xx_hal_pwr.o" --omf_browse "p02_location_ lora_gateway_hal\stm32f1xx_hal_pwr.crf" --depend "p02_location_ lora_gateway_hal\stm32f1xx_hal_pwr.d")
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c)(0x669E6878)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\stm32f1xx_hal_flash.o" --omf_browse "p02_location_ lora_gateway_hal\stm32f1xx_hal_flash.crf" --depend "p02_location_ lora_gateway_hal\stm32f1xx_hal_flash.d")
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c)(0x669E6878)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\stm32f1xx_hal_flash_ex.o" --omf_browse "p02_location_ lora_gateway_hal\stm32f1xx_hal_flash_ex.crf" --depend "p02_location_ lora_gateway_hal\stm32f1xx_hal_flash_ex.d")
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c)(0x669E6878)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\stm32f1xx_hal_exti.o" --omf_browse "p02_location_ lora_gateway_hal\stm32f1xx_hal_exti.crf" --depend "p02_location_ lora_gateway_hal\stm32f1xx_hal_exti.d")
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c)(0x669E6879)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\stm32f1xx_hal_tim.o" --omf_browse "p02_location_ lora_gateway_hal\stm32f1xx_hal_tim.crf" --depend "p02_location_ lora_gateway_hal\stm32f1xx_hal_tim.d")
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c)(0x669E6879)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\stm32f1xx_hal_tim_ex.o" --omf_browse "p02_location_ lora_gateway_hal\stm32f1xx_hal_tim_ex.crf" --depend "p02_location_ lora_gateway_hal\stm32f1xx_hal_tim_ex.d")
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c)(0x669E6879)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\stm32f1xx_hal_uart.o" --omf_browse "p02_location_ lora_gateway_hal\stm32f1xx_hal_uart.crf" --depend "p02_location_ lora_gateway_hal\stm32f1xx_hal_uart.d")
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (../Core/Src/system_stm32f1xx.c)(0x669E6875)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\system_stm32f1xx.o" --omf_browse "p02_location_ lora_gateway_hal\system_stm32f1xx.crf" --depend "p02_location_ lora_gateway_hal\system_stm32f1xx.d")
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (..\Development\Com\Com_config.h)(0x68932C79)()
+F (..\Development\Com\Com_Debug.c)(0x688C338F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\com_debug.o" --omf_browse "p02_location_ lora_gateway_hal\com_debug.crf" --depend "p02_location_ lora_gateway_hal\com_debug.d")
+I (..\Development\Com\Com_Debug.h)(0x688D8915)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdio.h)(0x66E15DA1)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\string.h)(0x66E15DA3)
+I (../Core/Inc/usart.h)(0x6891BA9E)
+I (../Core/Inc/main.h)(0x6892F495)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (..\Development\Com\Com_Debug.h)(0x688D8915)()
+F (..\Development\Com\Com_Util.c)(0x688DE445)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\com_util.o" --omf_browse "p02_location_ lora_gateway_hal\com_util.crf" --depend "p02_location_ lora_gateway_hal\com_util.d")
+I (..\Development\Com\Com_Util.h)(0x688F0AEA)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdio.h)(0x66E15DA1)
+I (../Core/Inc/main.h)(0x6892F495)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\time.h)(0x66E15DA4)
+F (..\Development\Com\Com_Util.h)(0x688F0AEA)()
+F (..\Development\Int\Int_LLCC68.c)(0x6891D955)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\int_llcc68.o" --omf_browse "p02_location_ lora_gateway_hal\int_llcc68.crf" --depend "p02_location_ lora_gateway_hal\int_llcc68.d")
+I (..\Development\Int\Int_LLCC68.h)(0x6891E0DC)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (..\Development\Int\Lora\driver_llcc68.h)(0x689189D4)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdio.h)(0x66E15DA1)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\string.h)(0x66E15DA3)
+I (..\Development\Int\Lora\driver_llcc68_interface.h)(0x689187E5)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdarg.h)(0x66E15D9F)
+I (../Core/Inc/spi.h)(0x6892F494)
+I (../Core/Inc/main.h)(0x6892F495)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (..\Development\Int\Int_LLCC68.h)(0x6891E0DC)()
+F (..\Development\Int\Int_W5500.c)(0x689357F0)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\int_w5500.o" --omf_browse "p02_location_ lora_gateway_hal\int_w5500.crf" --depend "p02_location_ lora_gateway_hal\int_w5500.d")
+I (..\Development\Int\Int_W5500.h)(0x6893321E)
+I (..\Development\Int\Ethernet\wizchip_conf.h)(0x68930CE6)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Core/Inc/spi.h)(0x6892F494)
+I (../Core/Inc/main.h)(0x6892F495)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+I (..\Development\Int\Ethernet\W5500/w5500.h)(0x6836FF84)
+I (..\Development\Int\Ethernet\socket.h)(0x6836FF7F)
+I (..\Development\Com\Com_Debug.h)(0x688D8915)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdio.h)(0x66E15DA1)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\string.h)(0x66E15DA3)
+I (../Core/Inc/usart.h)(0x6891BA9E)
+I (..\Development\Com\Com_Util.h)(0x688F0AEA)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\time.h)(0x66E15DA4)
+I (..\Development\Com\Com_Config.h)(0x68932C79)
+F (..\Development\Int\Int_W5500.h)(0x6893321E)()
+F (..\Development\Int\Lora\driver_llcc68.c)(0x68918982)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\driver_llcc68.o" --omf_browse "p02_location_ lora_gateway_hal\driver_llcc68.crf" --depend "p02_location_ lora_gateway_hal\driver_llcc68.d")
+I (..\Development\Int\Lora\driver_llcc68.h)(0x689189D4)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdio.h)(0x66E15DA1)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\string.h)(0x66E15DA3)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\math.h)(0x66E15D97)
+F (..\Development\Int\Lora\driver_llcc68.h)(0x689189D4)()
+F (..\Development\Int\Lora\driver_llcc68_interface.c)(0x68918A82)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\driver_llcc68_interface.o" --omf_browse "p02_location_ lora_gateway_hal\driver_llcc68_interface.crf" --depend "p02_location_ lora_gateway_hal\driver_llcc68_interface.d")
+I (..\Development\Int\Lora\driver_llcc68_interface.h)(0x689187E5)
+I (..\Development\Int\Lora\driver_llcc68.h)(0x689189D4)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdio.h)(0x66E15DA1)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\string.h)(0x66E15DA3)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdarg.h)(0x66E15D9F)
+I (../Core/Inc/spi.h)(0x6892F494)
+I (../Core/Inc/main.h)(0x6892F495)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+F (..\Development\Int\Lora\driver_llcc68_interface.h)(0x689187E5)()
+F (..\Development\Int\Ethernet\socket.c)(0x6836FF7F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\socket.o" --omf_browse "p02_location_ lora_gateway_hal\socket.crf" --depend "p02_location_ lora_gateway_hal\socket.d")
+I (..\Development\Int\Ethernet\socket.h)(0x6836FF7F)
+I (..\Development\Int\Ethernet\wizchip_conf.h)(0x68930CE6)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Core/Inc/spi.h)(0x6892F494)
+I (../Core/Inc/main.h)(0x6892F495)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+I (..\Development\Int\Ethernet\W5500/w5500.h)(0x6836FF84)
+F (..\Development\Int\Ethernet\socket.h)(0x6836FF7F)()
+F (..\Development\Int\Ethernet\wizchip_conf.c)(0x689329AB)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\wizchip_conf.o" --omf_browse "p02_location_ lora_gateway_hal\wizchip_conf.crf" --depend "p02_location_ lora_gateway_hal\wizchip_conf.d")
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (..\Development\Int\Ethernet\wizchip_conf.h)(0x68930CE6)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Core/Inc/spi.h)(0x6892F494)
+I (../Core/Inc/main.h)(0x6892F495)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+I (..\Development\Int\Ethernet\W5500/w5500.h)(0x6836FF84)
+F (..\Development\Int\Ethernet\wizchip_conf.h)(0x68930CE6)()
+F (..\Development\Int\Ethernet\W5500\dhcp.c)(0x6836FF84)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\dhcp.o" --omf_browse "p02_location_ lora_gateway_hal\dhcp.crf" --depend "p02_location_ lora_gateway_hal\dhcp.d")
+I (..\Development\Int\Ethernet\socket.h)(0x6836FF7F)
+I (..\Development\Int\Ethernet\wizchip_conf.h)(0x68930CE6)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Core/Inc/spi.h)(0x6892F494)
+I (../Core/Inc/main.h)(0x6892F495)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+I (..\Development\Int\Ethernet\W5500/w5500.h)(0x6836FF84)
+I (..\Development\Int\Ethernet\W5500\dhcp.h)(0x6836FF84)
+F (..\Development\Int\Ethernet\W5500\dhcp.h)(0x6836FF84)()
+F (..\Development\Int\Ethernet\W5500\dns.c)(0x6836FF84)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\dns.o" --omf_browse "p02_location_ lora_gateway_hal\dns.crf" --depend "p02_location_ lora_gateway_hal\dns.d")
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\string.h)(0x66E15DA3)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdlib.h)(0x66E15DA1)
+I (..\Development\Int\Ethernet\socket.h)(0x6836FF7F)
+I (..\Development\Int\Ethernet\wizchip_conf.h)(0x68930CE6)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Core/Inc/spi.h)(0x6892F494)
+I (../Core/Inc/main.h)(0x6892F495)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+I (..\Development\Int\Ethernet\W5500/w5500.h)(0x6836FF84)
+I (..\Development\Int\Ethernet\W5500\dns.h)(0x6836FF84)
+F (..\Development\Int\Ethernet\W5500\dns.h)(0x6836FF84)()
+F (..\Development\Int\Ethernet\W5500\httpParser.c)(0x6836FF84)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\httpparser.o" --omf_browse "p02_location_ lora_gateway_hal\httpparser.crf" --depend "p02_location_ lora_gateway_hal\httpparser.d")
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdio.h)(0x66E15DA1)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\string.h)(0x66E15DA3)
+I (..\Development\Int\Ethernet\socket.h)(0x6836FF7F)
+I (..\Development\Int\Ethernet\wizchip_conf.h)(0x68930CE6)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Core/Inc/spi.h)(0x6892F494)
+I (../Core/Inc/main.h)(0x6892F495)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+I (..\Development\Int\Ethernet\W5500/w5500.h)(0x6836FF84)
+I (..\Development\Int\Ethernet\W5500\httpParser.h)(0x6836FF84)
+F (..\Development\Int\Ethernet\W5500\httpParser.h)(0x6836FF84)()
+F (..\Development\Int\Ethernet\W5500\httpServer.c)(0x6836FF84)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\httpserver.o" --omf_browse "p02_location_ lora_gateway_hal\httpserver.crf" --depend "p02_location_ lora_gateway_hal\httpserver.d")
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdio.h)(0x66E15DA1)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\string.h)(0x66E15DA3)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdlib.h)(0x66E15DA1)
+I (..\Development\Int\Ethernet\socket.h)(0x6836FF7F)
+I (..\Development\Int\Ethernet\wizchip_conf.h)(0x68930CE6)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (../Core/Inc/spi.h)(0x6892F494)
+I (../Core/Inc/main.h)(0x6892F495)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+I (..\Development\Int\Ethernet\W5500/w5500.h)(0x6836FF84)
+I (..\Development\Int\Ethernet\W5500\httpServer.h)(0x6836FF84)
+I (..\Development\Int\Ethernet\W5500\httpParser.h)(0x6836FF84)
+I (..\Development\Int\Ethernet\W5500\httpUtil.h)(0x6836FF84)
+F (..\Development\Int\Ethernet\W5500\httpServer.h)(0x6836FF84)()
+F (..\Development\Int\Ethernet\W5500\httpUtil.c)(0x6836FF85)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\httputil.o" --omf_browse "p02_location_ lora_gateway_hal\httputil.crf" --depend "p02_location_ lora_gateway_hal\httputil.d")
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdio.h)(0x66E15DA1)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\string.h)(0x66E15DA3)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdlib.h)(0x66E15DA1)
+I (..\Development\Int\Ethernet\W5500\httpUtil.h)(0x6836FF84)
+I (..\Development\Int\Ethernet\W5500\httpServer.h)(0x6836FF84)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (..\Development\Int\Ethernet\W5500\httpParser.h)(0x6836FF84)
+F (..\Development\Int\Ethernet\W5500\httpUtil.h)(0x6836FF84)()
+F (..\Development\Int\Ethernet\W5500\w5500.c)(0x6836FF83)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\Development\Com -I ..\Development\Int -I ..\Development\Int\Lora -I ..\Development\Int\Ethernet -I ..\Development\Int\Ethernet\W5500-I.\RTE\_P02_Location__Lora_Gateway_HAL-IE:\project_ruanjian\Keil_C51\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include-IE:\project_ruanjian\Keil_C51\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="542" -DSTM32F10X_HD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xE-o "p02_location_ lora_gateway_hal\w5500.o" --omf_browse "p02_location_ lora_gateway_hal\w5500.crf" --depend "p02_location_ lora_gateway_hal\w5500.d")
+I (..\Development\Int\Ethernet\W5500\w5500.h)(0x6836FF84)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stdint.h)(0x66E15DA0)
+I (..\Development\Int\Ethernet\wizchip_conf.h)(0x68930CE6)
+I (../Core/Inc/spi.h)(0x6892F494)
+I (../Core/Inc/main.h)(0x6892F495)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x669E6878)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6891BA9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x669E6878)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x669E6875)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xe.h)(0x669E6875)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x686B6DC8)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x669E6875)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x669E6875)
+I (E:\project_ruanjian\Keil_C51\ARM\ARMCC\include\stddef.h)(0x66E15D9F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x669E6878)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x669E6879)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x669E6879)
+I (..\Development\Int\Ethernet\W5500/w5500.h)(0x6836FF84)
+F (..\Development\Int\Ethernet\W5500\w5500.h)(0x6836FF84)()

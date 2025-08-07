@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        "com_debug.h": "c",
+        "stm32f1xx_hal.h": "c",
+        "com_util.h": "c",
+        "main.h": "c",
+        "int_ds3553.h": "c",
+        "i2c.h": "c",
+        "gpio.h": "c"
+    }
+}
